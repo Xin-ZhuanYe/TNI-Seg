@@ -1,3 +1,3 @@
 # TNI-Seg
 
-The code will be released here when the paper is published in the AAAI-27 proceedings.
+The official TNI-Seg implementation is being prepared for release and will be available here soon.
